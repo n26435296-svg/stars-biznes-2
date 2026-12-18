@@ -1,6 +1,8 @@
 (function () {
   "use strict";
 
+  const ADMIN_TELEGRAM = "Nazarbek1777";
+
   const TRANSLATIONS = {
     uz: {
       nav_home: "Bosh sahifa",
@@ -8,11 +10,11 @@
       nav_pricing: "Tariflar",
       hero_eyebrow: "Rasmiy va shaffof xizmat",
       hero_title: "Telegram Stars va Premium ishonchli qo'llardan",
-      hero_subtitle: "O'zingiz yoki yaqinlaringiz uchun Telegram Stars paketlari hamda Premium obunasini bir necha daqiqada xavfsiz buyurtma qiling.",
+      hero_subtitle: "O'zingiz yoki yaqinlaringiz uchun Telegram Stars paketlari, Gifts hamda Premium obunasini bir necha daqiqada xavfsiz buyurtma qiling.",
       hero_cta: "Buyurtma berish",
       features_title: "Nima uchun aynan stars.uz?",
       feat1_title: "Tezkor yetkazib berish",
-      feat1_text: "Buyurtma tasdiqlangach, Stars yoki Premium obuna odatda 5–15 daqiqa ichida hisobingizga tushiriladi.",
+      feat1_text: "Buyurtma tasdiqlangach, Stars, Gifts yoki Premium obuna odatda 5–15 daqiqa ichida hisobingizga tushiriladi.",
       feat2_title: "Hisob xavfsizligi",
       feat2_text: "Biz sizning parolingiz yoki SMS kodingizni hech qachon so'ramaymiz. Faqat Telegram @username manzili kifoya.",
       feat3_title: "Shaffof narxlar",
@@ -30,9 +32,8 @@
       currency: "so'm",
       btn_order: "Buyurtma berish",
       footer_rights: "Barcha huquqlar himoyalangan.",
-      footer_cta: "Barcha xizmatlarni ko'rish",
       services_title: "Xizmatlar va paketlar",
-      services_subtitle: "Kerakli toifani tanlang va buyurtmani bir necha soniyada rasmiylashtiring.",
+      services_subtitle: "Kerakli toifani tanlang va buyurtmani @Nazarbek1777 ga yuboring.",
       filter_all: "Barchasi",
       filter_stars: "Telegram Stars",
       filter_gifts: "Gifts",
@@ -69,10 +70,8 @@
       label_username: "Telegram @username",
       label_contact: "Telefon raqami (bog'lanish uchun)",
       label_note: "Izoh (ixtiyoriy)",
-      btn_submit: "Buyurtma yuborish",
-      status_sending: "Yuborilmoqda...",
-      status_ok: "Buyurtmangiz qabul qilindi. Tez orada bog'lanamiz.",
-      status_err: "Xatolik yuz berdi. Iltimos, qayta urinib ko'ring."
+      btn_submit: "Telegram'da @Nazarbek1777 ga yozish",
+      status_ok: "Telegram ochilmoqda... Xabarni yuboring."
     },
     ru: {
       nav_home: "Главная",
@@ -80,11 +79,11 @@
       nav_pricing: "Тарифы",
       hero_eyebrow: "Официальный и прозрачный сервис",
       hero_title: "Telegram Stars и Premium из надёжных рук",
-      hero_subtitle: "Оформите пакеты Telegram Stars и подписку Premium для себя или близких безопасно и за несколько минут.",
+      hero_subtitle: "Оформите пакеты Telegram Stars, Gifts и подписку Premium для себя или близких безопасно и за несколько минут.",
       hero_cta: "Оформить заказ",
       features_title: "Почему выбирают stars.uz?",
       feat1_title: "Быстрая доставка",
-      feat1_text: "После подтверждения заказа Stars или Premium обычно поступают на ваш аккаунт в течение 5–15 минут.",
+      feat1_text: "После подтверждения заказа Stars, Gifts или Premium обычно поступают на ваш аккаунт в течение 5–15 минут.",
       feat2_title: "Безопасность аккаунта",
       feat2_text: "Мы никогда не запрашиваем пароль или код из SMS. Достаточно указать ваш @username.",
       feat3_title: "Прозрачные цены",
@@ -102,9 +101,8 @@
       currency: "сум",
       btn_order: "Заказать",
       footer_rights: "Все права защищены.",
-      footer_cta: "Смотреть все услуги",
       services_title: "Услуги и пакеты",
-      services_subtitle: "Выберите подходящую категорию и оформите заявку за несколько секунд.",
+      services_subtitle: "Выберите категорию и отправьте заказ @Nazarbek1777.",
       filter_all: "Все",
       filter_stars: "Telegram Stars",
       filter_gifts: "Gifts",
@@ -141,10 +139,8 @@
       label_username: "Telegram @username",
       label_contact: "Номер телефона (для связи)",
       label_note: "Комментарий (необязательно)",
-      btn_submit: "Отправить заказ",
-      status_sending: "Отправка...",
-      status_ok: "Заказ принят. Мы скоро свяжемся с вами.",
-      status_err: "Произошла ошибка. Пожалуйста, попробуйте снова."
+      btn_submit: "Написать @Nazarbek1777 в Telegram",
+      status_ok: "Открывается Telegram... Отправьте сообщение."
     },
     en: {
       nav_home: "Home",
@@ -152,11 +148,11 @@
       nav_pricing: "Pricing",
       hero_eyebrow: "Reliable and transparent service",
       hero_title: "Telegram Stars and Premium you can trust",
-      hero_subtitle: "Order Telegram Stars packages and Premium subscriptions for yourself or others safely in just minutes.",
+      hero_subtitle: "Order Telegram Stars packages, Gifts, and Premium subscriptions safely in just minutes.",
       hero_cta: "Place an Order",
       features_title: "Why choose stars.uz?",
       feat1_title: "Fast delivery",
-      feat1_text: "Once confirmed, Stars or Premium subscriptions are typically delivered within 5–15 minutes.",
+      feat1_text: "Once confirmed, Stars, Gifts, or Premium subscriptions are typically delivered within 5–15 minutes.",
       feat2_title: "Account safety",
       feat2_text: "We never ask for passwords or SMS codes. Only your public Telegram @username is required.",
       feat3_title: "Transparent pricing",
@@ -174,9 +170,8 @@
       currency: "UZS",
       btn_order: "Order now",
       footer_rights: "All rights reserved.",
-      footer_cta: "View all services",
       services_title: "Services & Packages",
-      services_subtitle: "Select a category and submit your order in seconds.",
+      services_subtitle: "Select a category and send your order to @Nazarbek1777.",
       filter_all: "All",
       filter_stars: "Telegram Stars",
       filter_gifts: "Gifts",
@@ -213,10 +208,8 @@
       label_username: "Telegram @username",
       label_contact: "Phone number (for contact)",
       label_note: "Note (optional)",
-      btn_submit: "Submit order",
-      status_sending: "Sending...",
-      status_ok: "Order received. We will contact you shortly.",
-      status_err: "Something went wrong. Please try again."
+      btn_submit: "Message @Nazarbek1777 on Telegram",
+      status_ok: "Opening Telegram... Send the prefilled message."
     }
   };
 
@@ -333,12 +326,24 @@
     });
   }
 
+  function buildTelegramUrl(service, username, phone, note) {
+    const lines = [
+      "Assalomu alaykum! Yangi buyurtma (stars.uz):",
+      `Xizmat: ${service}`,
+      `Telegram: ${username}`,
+      `Telefon: ${phone}`
+    ];
+    if (note) {
+      lines.push(`Izoh: ${note}`);
+    }
+    return `https://t.me/${ADMIN_TELEGRAM}?text=${encodeURIComponent(lines.join("\n"))}`;
+  }
+
   function initOrderModal() {
     const modal = document.getElementById("order-modal");
     const form = document.getElementById("order-form");
     const serviceInput = document.getElementById("order-service");
     const statusEl = document.getElementById("form-status");
-    const submitBtn = document.getElementById("submit-btn");
     if (!modal || !form || !serviceInput) return;
 
     function openModal(serviceName) {
@@ -376,42 +381,21 @@
       }
     }
 
-    form.addEventListener("submit", async (e) => {
+    form.addEventListener("submit", (e) => {
       e.preventDefault();
       const lang = getSavedLang();
       const dict = TRANSLATIONS[lang];
 
-      submitBtn.disabled = true;
-      statusEl.className = "form-status";
-      statusEl.textContent = dict.status_sending;
+      const service = serviceInput.value.trim();
+      const username = document.getElementById("order-username").value.trim();
+      const phone = document.getElementById("order-contact").value.trim();
+      const note = document.getElementById("order-note").value.trim();
 
-      const payload = {
-        service: serviceInput.value.trim(),
-        username: document.getElementById("order-username").value.trim(),
-        phone: document.getElementById("order-contact").value.trim(),
-        note: document.getElementById("order-note").value.trim()
-      };
+      const tgUrl = buildTelegramUrl(service, username, phone, note);
+      statusEl.textContent = dict.status_ok;
+      statusEl.className = "form-status is-success";
 
-      try {
-        const res = await fetch("/api/order", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload)
-        });
-
-        if (!res.ok) throw new Error("Network response error");
-
-        const data = await res.json();
-        const idSuffix = data.orderId ? ` (#${data.orderId})` : "";
-        statusEl.textContent = `${dict.status_ok}${idSuffix}`;
-        statusEl.classList.add("is-success");
-        form.reset();
-      } catch (err) {
-        statusEl.textContent = dict.status_err;
-        statusEl.classList.add("is-error");
-      } finally {
-        submitBtn.disabled = false;
-      }
+      window.open(tgUrl, "_blank", "noopener,noreferrer");
     });
   }
 

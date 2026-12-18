@@ -506,6 +506,7 @@ html[data-theme="dark"] .icon-sun {
 }
 
 .product-card {
+  position: relative;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
@@ -518,11 +519,38 @@ html[data-theme="dark"] .icon-sun {
   display: none;
 }
 
-.product-img {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+.product-card.is-popular {
+  border-color: var(--color-accent);
+  border-width: 2px;
+}
+
+.badge-popular {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+  background-color: var(--color-accent);
+  color: var(--color-accent-text);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+}
+
+.product-visual {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem 1.25rem;
   border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  color: var(--color-accent);
+}
+
+.product-qty {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-text);
 }
 
 .product-body {
@@ -544,18 +572,27 @@ html[data-theme="dark"] .icon-sun {
   flex: 1;
 }
 
-.product-footer {
+.price-box {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  padding-top: 0.75rem;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-top: 0.65rem;
   border-top: 1px solid var(--color-border);
 }
 
-.product-price {
+.price-old {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.price-new {
+  font-size: 1.1rem;
   font-weight: 700;
-  font-size: 1rem;
+  color: #15803d;
+}
+
+html[data-theme="dark"] .price-new {
+  color: #22c55e;
 }
 
 /* Modal */
@@ -648,10 +685,6 @@ html[data-theme="dark"] .icon-sun {
   color: #15803d;
 }
 
-.form-status.is-error {
-  color: #b91c1c;
-}
-
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--color-border);
@@ -702,7 +735,7 @@ html[data-theme="dark"] .icon-sun {
 }
 
 /* Tablet (768px) */
-@media (min-width: 768px) {
+@media (min-width: 748px) {
   .container {
     padding-inline: var(--space-3);
   }
@@ -742,7 +775,7 @@ html[data-theme="dark"] .icon-sun {
   }
 }
 
-/* Desktop (1280px) */
+/* Desktop (1024px–1280px) */
 @media (min-width: 1024px) {
   .hero {
     padding-block: var(--space-6) var(--space-8);
