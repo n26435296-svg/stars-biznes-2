@@ -328,7 +328,7 @@
 
   function buildTelegramUrl(service, username, phone, note) {
     const lines = [
-      "Assalomu alaykum! Yangi buyurtma (stars.uz):",
+      "Assalomu alaykum! Yangi buyurtma!",
       `Xizmat: ${service}`,
       `Telegram: ${username}`,
       `Telefon: ${phone}`
