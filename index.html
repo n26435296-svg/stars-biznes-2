@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uz" data-theme="light">
+<html lang="uz" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,10 +16,14 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="page-transition" id="page-transition" aria-hidden="true">
+    <div class="page-transition-star">★</div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand" aria-label="stars.uz bosh sahifa">
-        <svg class="brand-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <svg class="brand-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path d="M12 2.5l2.8 6.4 6.9.7-5.2 4.6 1.5 6.8L12 17.5 6 21l1.5-6.8-5.2-4.6 6.9-.7L12 2.5z" fill="currentColor"/>
         </svg>
         <span class="brand-text">stars.uz</span>
@@ -27,10 +31,9 @@
 
       <nav class="main-nav" id="main-nav" aria-label="Asosiy menyu">
         <ul class="nav-list">
-          <li><a href="https://t.me/stars_uz_app" target="_blank" rel="noopener noreferrer" class="nav-link">Telegram Bot</a></li>
+          <li><a href="https://t.me/nazarbek_tg" target="_blank" rel="noopener noreferrer" class="nav-link" data-i18n="nav_channel">Telegram Kanal</a></li>
           <li><a href="index.html" class="nav-link is-active" aria-current="page" data-i18n="nav_home">Bosh sahifa</a></li>
           <li><a href="services.html" class="nav-link" data-i18n="nav_services">Xizmatlar</a></li>
-          <li><a href="#pricing" class="nav-link" data-i18n="nav_pricing">Tariflar</a></li>
         </ul>
       </nav>
 
@@ -50,6 +53,8 @@
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
+
+        <a href="https://t.me/Nazarbek1777" target="_blank" rel="noopener noreferrer" class="help-btn" data-i18n="btn_help">Yordam</a>
 
         <button type="button" class="burger-btn" id="burger-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Menyuni ochish">
           <span class="burger-line"></span>
@@ -71,86 +76,11 @@
             <a href="services.html" class="btn btn-primary" data-i18n="hero_cta">Buyurtma berish</a>
           </div>
         </div>
-        <div class="hero-media">
-          <img
-            src="https://minio.playdom.uz/playdom/games/2026/07/21/1c232e2a-8bb2-4415-be34-bccb49bbca6f.jpeg"
-            alt="Telegram ilovasi va raqamli xizmatlardan foydalanish jarayoni"
-            width="1200"
-            height="1200"
-            class="hero-image"
-          >
-        </div>
-      </div>
-    </section>
 
-    <section class="features section reveal" id="features">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title" data-i18n="features_title">Nima uchun aynan stars.uz?</h2>
-        </div>
-        <div class="features-grid">
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
-              </svg>
-            </div>
-            <h3 class="feature-title" data-i18n="feat1_title">Tezkor yetkazib berish</h3>
-            <p class="feature-text" data-i18n="feat1_text">Buyurtma tasdiqlangach, Stars, Gifts yoki Premium obuna odatda 5–15 daqiqa ichida hisobingizga tushiriladi.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                <path d="M9 12l2 2 4-4"></path>
-              </svg>
-            </div>
-            <h3 class="feature-title" data-i18n="feat2_title">Hisob xavfsizligi</h3>
-            <p class="feature-text" data-i18n="feat2_text">Biz sizning parolingiz yoki SMS kodingizni hech qachon so'ramaymiz. Faqat Telegram @username manzili kifoya.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
-                <path d="M2 10h20"></path>
-              </svg>
-            </div>
-            <h3 class="feature-title" data-i18n="feat3_title">Shaffof narxlar</h3>
-            <p class="feature-text" data-i18n="feat3_text">Yashirin komissiyalarsiz aniq narxlar. Buyurtma berishdan oldin barcha shartlarni oldindan ko'rib chiqasiz.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="pricing section reveal" id="pricing">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title" data-i18n="pricing_title">Ommabop tariflar</h2>
-        </div>
-        <div class="pricing-grid">
-          <article class="pricing-card">
-            <h3 class="pricing-name" data-i18n="plan1_name">50 Telegram Stars</h3>
-            <p class="pricing-price">11 000 <span data-i18n="currency">so'm</span></p>
-            <p class="pricing-desc" data-i18n="plan1_desc">Kichik xaridlar, sovg'alar va botlarda tezkor to'lovlar uchun qulay boshlang'ich paket.</p>
-            <a href="services.html?service=stars-50" class="btn btn-outline" data-i18n="btn_order">Buyurtma berish</a>
-          </article>
-
-          <article class="pricing-card is-featured">
-            <span class="badge-recommended" data-i18n="badge_recommended">Tavsiya</span>
-            <h3 class="pricing-name" data-i18n="plan2_name">Telegram Premium (3 oy)</h3>
-            <p class="pricing-price">167 000 <span data-i18n="currency">so'm</span></p>
-            <p class="pricing-desc" data-i18n="plan2_desc">Kengaytirilgan cheklovlar, tezkor yuklash, ovozli xabarlarni matnga o'girish va reklamasiz tajriba.</p>
-            <a href="services.html?service=premium-3m" class="btn btn-primary" data-i18n="btn_order">Buyurtma berish</a>
-          </article>
-
-          <article class="pricing-card">
-            <h3 class="pricing-name" data-i18n="plan3_name">250 Telegram Stars</h3>
-            <p class="pricing-price">53 490 <span data-i18n="currency">so'm</span></p>
-            <p class="pricing-desc" data-i18n="plan3_desc">Doimiy foydalanuvchilar, kanallarni qo'llab-quvvatlash va mini-ilovalar uchun foydali hajm.</p>
-            <a href="services.html?service=stars-250" class="btn btn-outline" data-i18n="btn_order">Buyurtma berish</a>
-          </article>
+        <div class="hero-media" aria-hidden="true">
+          <div class="star-3d-frame">
+            <canvas id="star-3d-canvas" width="440" height="440"></canvas>
+          </div>
         </div>
       </div>
     </section>
@@ -158,7 +88,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy">&copy; 2026 stars.uz. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></p>
+      <p class="footer-copy">&copy; 2026 <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></p>
       <a href="https://t.me/Nazarbek1777" target="_blank" rel="noopener noreferrer" class="footer-link">@Nazarbek1777</a>
     </div>
   </footer>
